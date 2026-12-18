@@ -2,7 +2,7 @@
 
 **v0.1.0 — first public test release**
 
-> **What problem does it solve?** A PS5 DualSense controller connected to a PC does not go to sleep on its own the way it does on a PlayStation — leave it idle and its battery keeps draining. DualSense Power Keeper watches for idle time and automatically powers the controller off over Bluetooth or puts it into charge mode over USB, with a live battery indicator in the system tray.
+> **What problem does it solve?** A PS5 DualSense controller connected to a PC won't go to sleep on its own the way it does on a PlayStation, and there's no way to power it off manually — so it just keeps draining the battery. That's why many people find their controller won't charge at all when plugged into a PC. DualSense Power Keeper watches for idle time and automatically powers the controller off over Bluetooth or puts it into charge mode over USB, so the controller can actually charge while connected to a PC. It also shows the controller's battery level in real time in the system tray.
 
 [中文](README.md) · English
 
