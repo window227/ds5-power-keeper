@@ -2,6 +2,10 @@
 
 **v0.1.0 — 首个公开测试版**
 
+> **它解决什么问题？** PS5 的 DualSense 手柄连到电脑上后，不会像接在 PS5 主机上那样自动休眠，忘记关就会一直耗电。本工具在手柄空闲一段时间后，自动让它关机休眠（蓝牙）或进入充电状态（USB），并在系统托盘实时显示电量。
+
+中文 · [English](README.en.md)
+
 单文件、免安装、绿色的 DualSense 手柄充电/休眠管理工具。原生 C++ 编写，**不依赖 .NET / VCRedist，不附带任何 DLL**。
 
 - 下载：[Releases 页面](https://github.com/window227/ds5-power-keeper/releases/latest)
