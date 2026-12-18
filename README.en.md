@@ -95,7 +95,7 @@ For daily use, pick 1 minute or longer to avoid frequent power cycles.
 ## Privacy & license
 
 - Free to use — no ads, no in-app purchases, no telemetry, and no controller or system data is uploaded.
-- **Source code is not public**; this repository only contains documentation and release binaries. Binaries are provided "as is", without warranty.
+- Binaries are provided "as is", without warranty.
 - The "Support" entry is currently a placeholder; donation channels are being prepared.
 
 ## Version history
