@@ -8,8 +8,9 @@
 
 A single-file, portable, no-install utility for charging and sleeping DualSense controllers. Written in native C++ — **no .NET / VCRedist required, no bundled DLLs**.
 
+- Project: https://github.com/window227/ds5-power-keeper
 - Download: [Releases](https://github.com/window227/ds5-power-keeper/releases/latest)
-- Main program: `DualSensePowerKeeper.exe` (~486 KB)
+- Main program: `DualSensePowerKeeper.exe` (~487 KB)
 - Supported OS: Windows 10 / 11 (32-bit and 64-bit)
 
 ![Screenshot](preview.png)
