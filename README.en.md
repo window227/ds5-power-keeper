@@ -9,7 +9,7 @@
 A single-file, portable, no-install utility for charging and sleeping DualSense controllers. Written in native C++ — **no .NET / VCRedist required, no bundled DLLs**.
 
 - Download: [Releases](https://github.com/window227/ds5-power-keeper/releases/latest)
-- Main program: `DualSensePowerKeeper.exe` (~307 KB)
+- Main program: `DualSensePowerKeeper.exe` (~486 KB)
 - Supported OS: Windows 10 / 11 (32-bit and 64-bit)
 
 ![Screenshot](preview.png)
@@ -44,7 +44,7 @@ A single-file, portable, no-install utility for charging and sleeping DualSense 
 - Run mode: background monitoring / one-shot.
 - Sleep delay: four presets.
 - Idle strategy: input activity / handle usage / combined.
-- Bottom buttons: **Sleep now**, Support.
+- Bottom buttons: **Sleep now**, **Buy the author a cola :)**.
 
 The toggle in the top-right of the status card pauses or resumes background monitoring at any time. Minimizing or closing the window sends it to the system tray; right-click the tray icon to open the main window, sleep now, pause/resume monitoring, switch language, or exit.
 
@@ -96,8 +96,8 @@ For daily use, pick 1 minute or longer to avoid frequent power cycles.
 
 - Free to use — no ads, no in-app purchases, no telemetry, and no controller or system data is uploaded.
 - Binaries are provided "as is", without warranty.
-- The "Support" entry is currently a placeholder; donation channels are being prepared.
+- The "Buy the author a cola :)" entry embeds a real WeChat QR code for a ¥3 sponsor.
 
 ## Version history
 
-- **v0.1.0**: First public test release. Two modes, unified 4-step sleep delay, tray battery icon, pause/resume monitoring, Chinese/English UI, automatic HidHide whitelist registration.
+- **v0.1.0**: First public test release. Two modes, unified 4-step sleep delay, tray battery icon, pause/resume monitoring, Chinese/English UI, automatic HidHide whitelist registration, WeChat QR code, on-screen version number.
